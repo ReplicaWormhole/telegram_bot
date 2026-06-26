@@ -1,0 +1,6 @@
+.env
+.telegram-bot-state.json
+telegram_uploads/
+__pycache__/
+*.py[cod]
+*.log
